@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ae.voidview.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientTick",
+    "Region",
+    "Entities",
+    "Border"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,1 @@
+package net.minecraft; public class class_2784 {public double method_11976(){return 0;} public double method_11963(){return 0;} public double method_11958(){return 0;} public double method_11977(){return 0;}}

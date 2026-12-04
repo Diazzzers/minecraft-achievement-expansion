@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ae_voidview",
+  "version": "0.2.0-beta",
+  "name": "Achievement Expansion: Void View",
+  "description": "Client-side visual mask outside a small world border. Never deletes world blocks.",
+  "environment": "client",
+  "mixins": [
+    "ae_voidview.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  },
+  "breaks": {
+    "sodium": "*",
+    "iris": "*",
+    "optifabric": "*"
+  }
+}
